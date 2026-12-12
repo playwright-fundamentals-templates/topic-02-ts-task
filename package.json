@@ -1,0 +1,19 @@
+{
+  "name": "topic-02-ts-homework",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typecheck:optional": "tsc --noEmit -p tsconfig.optional.json",
+    "test": "tsx --test tests/news.test.ts",
+    "test:optional": "tsx --test tests/query.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
